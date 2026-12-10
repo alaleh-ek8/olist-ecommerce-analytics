@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.ipynb_checkpoints/
+chart_test.ipynb
+Business Analytics.json
+map.html
