@@ -7,3 +7,4 @@ plotly
 streamlit
 pydeck-carto
 requests
+streamlit-lottie
