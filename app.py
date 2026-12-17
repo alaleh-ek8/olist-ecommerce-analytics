@@ -54,7 +54,7 @@ def feedback_section():
             if not feedback_text.strip():
                 st.warning("Please enter your feedback before submitting.")
             else:
-                access_key = os.getenv("WEB3FORMS_ACCESS_KEY")
+                access_key = st.secrets["WEB3FORMS_ACCESS_KEY"]
                 payload = {
                     "access_key": access_key,
                     "message": feedback_text,
